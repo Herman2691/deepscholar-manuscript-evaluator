@@ -1,0 +1,14 @@
+# Secrets — ne jamais commiter
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
